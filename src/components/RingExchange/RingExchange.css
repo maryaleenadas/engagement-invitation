@@ -1,0 +1,138 @@
+
+.ring-scene {
+  min-height: 100vh;
+  min-height: 100svh;
+  width: 100%;
+
+  background:
+    radial-gradient(
+      circle at 50% 48%,
+      #fff9f6 0%,
+      transparent 55%
+    ),
+    linear-gradient(
+      135deg,
+      #f9e8eb,
+      #f2d9df
+    );
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  overflow: hidden;
+  position: relative;
+  padding: 45px 20px;
+  box-sizing: border-box;
+}
+
+.ring-scene-heading {
+  text-align: center;
+  z-index: 2;
+}
+
+.ring-scene-heading p {
+  color: #b3848e;
+  font-size: 10px;
+  letter-spacing: 5px;
+  margin-bottom: 18px;
+}
+
+.ring-scene-heading h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(27px, 4vw, 43px);
+  font-style: italic;
+  font-weight: 400;
+  color: #805964;
+  margin: 0 0 15px;
+}
+
+.ring-scene-heading span {
+  color: #a77d85;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+.ring-art {
+  width: min(100%, 850px);
+  margin: 15px auto 0;
+  position: relative;
+  z-index: 1;
+}
+
+.ring-art svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.ring-scene-footer {
+  color: #a77d85;
+  font-size: 10px;
+  letter-spacing: 4px;
+  margin-top: 5px;
+}
+
+.ring-continue {
+  border: 1px solid #c99ba4;
+  background: rgba(255, 250, 248, 0.65);
+  color: #91636e;
+
+  padding: 12px 27px;
+  border-radius: 40px;
+
+  font-family: Georgia, serif;
+  font-size: 13px;
+  letter-spacing: 0.5px;
+
+  cursor: pointer;
+  margin-top: 22px;
+
+  transition: all 0.3s ease;
+}
+
+.ring-continue:hover {
+  background: #bd8793;
+  color: white;
+  transform: translateY(-3px);
+}
+
+.ring-continue span {
+  margin-left: 6px;
+}
+
+@media (max-width: 600px) {
+  .ring-scene {
+    padding: 35px 12px;
+  }
+
+  .ring-scene-heading h1 {
+    font-size: 29px;
+  }
+
+  .ring-scene-heading span {
+    font-size: 11px;
+  }
+
+  .ring-art {
+    width: 112%;
+    max-width: none;
+  }
+
+  .ring-scene-footer {
+    font-size: 8px;
+    letter-spacing: 2px;
+  }
+
+  .ring-continue {
+    margin-top: 25px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ring-continue {
+    transition: none;
+  }
+}

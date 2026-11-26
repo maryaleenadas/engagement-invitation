@@ -1,0 +1,41 @@
+
+/* Keep the original blush-pink theme */
+.envelope-screen,
+.ring-scene,
+.invitation-reveal {
+  position: relative;
+  isolation: isolate;
+  background: transparent;
+}
+
+/* Subtle couple photograph behind every scene */
+.envelope-screen::before,
+.ring-scene::before,
+.invitation-reveal::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+
+  background:
+    linear-gradient(
+      rgba(249, 232, 235, 0.90),
+      rgba(244, 220, 225, 0.92)
+    ),
+    url("/images/background-couple.jpeg");
+
+  background-size: cover;
+  background-position: center 55%;
+  background-repeat: no-repeat;
+
+  pointer-events: none;
+}
+
+/* Slightly adjust the image position on phones */
+@media (max-width: 600px) {
+  .envelope-screen::before,
+  .ring-scene::before,
+  .invitation-reveal::before {
+    background-position: center 50%;
+  }
+}
